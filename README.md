@@ -1,4 +1,4 @@
-# SwatCharacter
+# Package - SwatCharacter
 Humanoide S.W.A.T. de Mixamo. 
 - Incluye un prefab con la animación idle.
 
